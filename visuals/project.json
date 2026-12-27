@@ -1,0 +1,52 @@
+{
+  "project": "Teacher Paperwork Retirement Lab",
+  "audience": "Teachers and school records teams",
+  "timezone": "Asia/Karachi",
+  "relevancy": {
+    "label": "Planning relevancy",
+    "start": null,
+    "end": null,
+    "priority_months": [],
+    "basis": "Dates and local priority months await confirmation in the published planning material.",
+    "colors": {
+      "high": "#166534",
+      "moderate": "#854d0e",
+      "low": "#475569"
+    }
+  },
+  "sdg": [
+    4
+  ],
+  "demographics": {
+    "source": "README.md and PILOT_PLAN.md · planning assumptions pending field validation",
+    "accent": "#087f72",
+    "dimensions": [
+      {
+        "label": "Target groups",
+        "categories": [
+          {
+            "label": "Teachers (up to 10 planned)",
+            "percent": null
+          },
+          {
+            "label": "School leader",
+            "percent": null
+          },
+          {
+            "label": "Records owner",
+            "percent": null
+          }
+        ]
+      },
+      {
+        "label": "Planned setting",
+        "categories": [
+          {
+            "label": "Two participating schools",
+            "percent": null
+          }
+        ]
+      }
+    ]
+  }
+}
